@@ -39,7 +39,9 @@ Evaluated end-to-end (`python -m benchmarks.benchmark`) on **180 unseen URLs** f
 | **Average Latency** | 6.59 ms |
 | **p95 Latency** | 6.87 ms |
 
-## Quick Start
+## Quick Start (https://phishshield-api-hz0t.onrender.com/docs)
+
+{The /extension folder already points to the live Render API—skip straight to Step 2 to try it immediately, or follow Steps 1, 3, and 4 to run/retrain locally.}
 
 ### 1. Backend & ML Setup
 ```bash
