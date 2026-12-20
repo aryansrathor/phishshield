@@ -2,6 +2,8 @@
 
 A real-time **Chromium (Manifest V3) browser extension** and **FastAPI + Machine Learning backend** that detects phishing, typosquatting, brand impersonation, and credential-harvesting login pages as you browse, displaying explainable risk verdicts and reasons.
 
+Live API Demo (Swagger UI): https://phishshield-api-hz0t.onrender.com/docs (First request may take some time. Most powerful warriors are patience and time.)
+
 ## Architecture
 
 ```mermaid
