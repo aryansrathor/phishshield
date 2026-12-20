@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "description": "Real-time phishing & lookalike brand detector backed by ML + security heuristics.",
   "permissions": ["storage", "activeTab"],
-  "host_permissions": ["http://127.0.0.1:8000/*"],
+  "host_permissions": ["https://phishshield-api-hz0t.onrender.com/*"],
   "background": {
     "service_worker": "background.js"
   },

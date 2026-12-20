@@ -1,5 +1,5 @@
 // Replace with your deployed HTTPS URL (e.g. "https://phishshield-api.onrender.com/analyze") when going live
-const API_URL = "http://127.0.0.1:8000/analyze";
+const API_URL = "https://phishshield-api-hz0t.onrender.com/analyze";
 const REQUEST_TIMEOUT_MS = 6000;
 
 function updateBadge(tabId, verdict) {
